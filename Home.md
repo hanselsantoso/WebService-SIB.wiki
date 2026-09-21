@@ -1,1 +1,64 @@
-Welcome to the WebService-SIB wiki!
+# Praktikum Web Service (SOA) — ISTTS
+
+S1 Sistem Informasi Bisnis · Ong, Hansel Santoso, S.Si., M.Kom.
+
+Mata kuliah ini membangun **web service (REST API)** selama satu semester:
+satu domain, struktur project yang sama, endpoint yang **tidak pernah berubah**
+sejak Minggu 2 — hanya implementasinya yang berlapis.
+
+## Stack
+
+- **Node.js 24 LTS** + **Express 4**
+- **MySQL** — raw query (Minggu 3), Sequelize (Minggu 4)
+- **Postman** — satu-satunya "frontend" sepanjang semester
+
+## Alur satu semester
+
+| Minggu | Materi | Tambahan baru |
+|---|---|---|
+| 1 | [[Pengantar Web Service & Review JavaScript\|Minggu 1]] | Node, nodemon, Postman |
+| 2 | [[REST Service Dasar dengan Express\|Minggu 2]] | Express, struktur routes/controllers |
+| 3 | [[REST Service dengan MySQL\|Minggu 3]] | mysql2/promise, pool, prepared statement |
+| 4 | ORM — model & relasi Sequelize | Sequelize, associations |
+| 5 | Form validation dengan Joi | Joi |
+| 6 | 3rd party API dengan axios | axios |
+| 7 | Auth & middleware dengan JWT | bcrypt, jsonwebtoken |
+| — | **UTS** | |
+| 8 | Business model — API key & rate limit | middleware API key, metering |
+| 9 | Database migration | sequelize-cli, seeders |
+| 10 | Dokumentasi Postman & automated testing | examples, newman |
+| 11 | File upload dengan multer | multer |
+| 12 | Hosting | platform deploy, remote DB |
+| 13 | OAuth2 | login pihak ketiga |
+| 14 | GraphQL dengan Apollo | @apollo/server |
+| — | **UAS** | |
+
+Minggu 4 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
+
+## Cara pakai repository
+
+Setiap minggu punya folder (`w1`, `w2`, ...) dengan isi yang selalu sama:
+
+| File | Isi |
+|---|---|
+| `README.md` | Cara menjalankan + daftar endpoint |
+| `PANDUAN.md` | Cara install + penjelasan materi minggu tersebut |
+| `TUGAS.md` | Latihan dan tugas yang dikumpulkan (bila ada) |
+| `postman/` | Koleksi Postman untuk mengetes semua endpoint |
+
+## Instalasi umum (sekali di awal semester)
+
+```bash
+node --version            # harus v24.x
+npm install -g nodemon
+```
+
+Plus [VS Code](https://code.visualstudio.com/) dan
+[Postman **desktop**](https://www.postman.com/downloads/) — versi web tidak
+bisa menjangkau `localhost`. Detail per minggu ada di halaman masing-masing.
+
+## Halaman minggu
+
+- [[Minggu 1]] — Pengantar Web Service & Review JavaScript
+- [[Minggu 2]] — REST Service Dasar dengan Express
+- [[Minggu 3]] — REST Service dengan MySQL
