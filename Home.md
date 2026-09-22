@@ -35,6 +35,21 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 
 Minggu 5 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
 
+## Untuk mahasiswa — repo ini hanya-baca untuk kalian
+
+Repo ini berisi materi dan starter project. Kalian tidak bisa (dan tidak
+perlu) commit/push ke sini — cukup `pull` untuk mendapat materi terbaru:
+
+```bash
+git clone https://github.com/hanselsantoso/WebService-SIB.git
+git pull   # update materi minggu-minggu berikutnya
+```
+
+Pekerjaan praktikum kalian disimpan di **repository sendiri**
+(`soa-prak<N>-<NRP>` — lihat `TUGAS.md` tiap minggu): buat repo kosong di
+GitHub atas nama kalian, salin folder minggu yang dikerjakan ke dalamnya,
+lalu push ke sana. `node_modules/` dan `.env` tidak pernah masuk git.
+
 ## Cara pakai repository
 
 Setiap minggu punya folder (`w1`, `w2`, ...) dengan isi yang selalu sama:
