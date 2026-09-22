@@ -1,6 +1,6 @@
 # Praktikum Web Service (SOA) — ISTTS
 
-S1 Sistem Informasi Bisnis · Ong, Hansel Santoso, S.Si., M.Kom.
+S1 Sistem Informasi Bisnis · Ong, Hansel Santoso, S.SI., M.Kom.
 
 Mata kuliah ini membangun **web service (REST API)** selama satu semester:
 satu domain, struktur project yang sama, endpoint yang **tidak pernah berubah**
