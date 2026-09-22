@@ -19,7 +19,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 1 | [[Pengantar Web Service & Review JavaScript\|Minggu 1]] | Node, nodemon, Postman |
 | 2 | [[REST Service Dasar dengan Express\|Minggu 2]] | Express, struktur routes/controllers |
 | 3 | [[REST Service dengan MySQL\|Minggu 3]] | mysql2/promise, pool, prepared statement |
-| 4 | ORM — model & relasi Sequelize | Sequelize, associations |
+| 4 | [[ORM — Model & Relasi Sequelize|Minggu 4]] | Sequelize, associations |
 | 5 | Form validation dengan Joi | Joi |
 | 6 | 3rd party API dengan axios | axios |
 | 7 | Auth & middleware dengan JWT | bcrypt, jsonwebtoken |
@@ -33,7 +33,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 14 | GraphQL dengan Apollo | @apollo/server |
 | — | **UAS** | |
 
-Minggu 4 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
+Minggu 5 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
 
 ## Cara pakai repository
 
