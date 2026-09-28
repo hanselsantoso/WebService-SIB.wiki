@@ -3,6 +3,7 @@
 **Minggu 3** · [REST Service dengan MySQL](Minggu-3)
 **Minggu 4** · [ORM — Model & Relasi Sequelize](Minggu-4)
 **Minggu 5** · [Form Validation dengan Joi](Minggu-5)
-Minggu 6–14 · *(menyusul)*
+**Minggu 6** · [3rd Party API dengan Axios](Minggu-6)
+Minggu 7–14 · *(menyusul)*
 ---
 **[Beranda](Home)**

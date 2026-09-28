@@ -21,7 +21,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 3 | [[REST Service dengan MySQL\|Minggu 3]] | mysql2/promise, pool, prepared statement |
 | 4 | [[ORM — Model & Relasi Sequelize|Minggu 4]] | Sequelize, associations |
 | 5 | [[Form Validation dengan Joi\|Minggu 5]] | Joi |
-| 6 | 3rd party API dengan axios | axios |
+| 6 | [[3rd Party API dengan Axios\|Minggu 6]] | axios |
 | 7 | Auth & middleware dengan JWT | bcrypt, jsonwebtoken |
 | — | **UTS** | |
 | 8 | Business model — API key & rate limit | middleware API key, metering |
@@ -33,7 +33,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 14 | GraphQL dengan Apollo | @apollo/server |
 | — | **UAS** | |
 
-Minggu 6 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
+Minggu 7 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
 
 ## Untuk mahasiswa — repo ini hanya-baca untuk kalian
 
