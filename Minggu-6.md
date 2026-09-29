@@ -1,7 +1,7 @@
 # Minggu 6 — 3rd Party API dengan Axios
 
 Lima minggu ini service kita hanya MELAYANI. Minggu ini ia juga
-MENGINJAK — memanggil API orang lain (jikan.moe). Sekarang ada dependensi
+MENGINJAK — memanggil API orang lain (Kitsu). Sekarang ada dependensi
 yang tidak kita kendalikan, tidak bisa kita perbaiki, dan tidak bisa kita
 percepat. Endpoint buku tidak berubah; yang baru: resource `contohAxios`
 dan notifikasi webhook. Folder ContohAxios butuh **internet**.
@@ -28,7 +28,7 @@ penanganan errornya berbeda.
 
 ### Reshape: kontrak milik kita
 
-Jikan mengembalikan puluhan field. Controller memetakan ke DELAPAN field
+Kitsu mengembalikan puluhan field (JSON:API, `data[i].attributes`). Controller memetakan ke DELAPAN field
 yang kita pilih (`KONTRAK_ANIME`). Consumer hanya bergantung pada delapan
 itu; kalau upstream berubah besok, yang kita perbaiki satu fungsi. Test
 Postman **payload upstream tidak bocor** menegakkan kontrak ini — dan
@@ -37,7 +37,8 @@ aturan inilah yang nanti membuat API project kalian bukan passthrough.
 ### Null-safe
 
 ```js
-trailer: item.trailer?.url ?? null
+trailer: item.attributes?.youtubeVideoId
+  ? `https://youtu.be/${item.attributes.youtubeVideoId}` : null
 ```
 
 Tidak semua anime punya trailer. Tanpa `?.`, satu item tanpa trailer =
@@ -72,5 +73,6 @@ ada walau Discord down. `DISCORD_WEBHOOK_URL` kosong = dilewati diam-diam.
 
 Koleksi `SOA-Minggu6.postman_collection.json`, environment `local`.
 Folder lama hijau seperti Minggu 5; folder **5 - ContohAxios** memanggil
-jikan.moe — kalau upstream-nya sedang down, response `502` dari endpoint
-kalian justru bukti penanganan gagalnya bekerja.
+Kitsu — kalau upstream-nya sedang down, response `502` dari endpoint
+kalian justru bukti penanganan gagalnya bekerja. Tanpa internet, pakai
+`UPSTREAM_ANIME` yang menunjuk ke mock lokal (lihat TUGAS Latihan 7).

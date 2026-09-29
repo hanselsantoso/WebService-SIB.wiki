@@ -17,7 +17,7 @@ setelahnya direview di sini.
 
 ### Apa itu web service
 
-Buka `https://api.jikan.moe/v4/anime?q=jojo&limit=3` — tidak ada halaman,
+Buka `https://kitsu.io/api/edge/anime?filter%5Btext%5D=jojo&page%5Blimit%5D=3` — tidak ada halaman,
 hanya JSON. Itulah web service. Lewat DevTools → Network, kenali delapan
 bagian anatomi pertukaran HTTP: method, URL, query parameters, request
 headers, status code, response headers, response body, response time.
