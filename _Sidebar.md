@@ -4,6 +4,7 @@
 **Minggu 4** · [ORM — Model & Relasi Sequelize](Minggu-4)
 **Minggu 5** · [Form Validation dengan Joi](Minggu-5)
 **Minggu 6** · [3rd Party API dengan Axios](Minggu-6)
-Minggu 7–14 · *(menyusul)*
+**Minggu 7** · [Auth & Middleware dengan JWT](Minggu-7)
+Minggu 8–14 · *(menyusul)*
 ---
 **[Beranda](Home)**

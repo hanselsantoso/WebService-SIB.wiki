@@ -22,7 +22,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 4 | [[ORM — Model & Relasi Sequelize|Minggu 4]] | Sequelize, associations |
 | 5 | [[Form Validation dengan Joi\|Minggu 5]] | Joi |
 | 6 | [[3rd Party API dengan Axios\|Minggu 6]] | axios |
-| 7 | Auth & middleware dengan JWT | bcrypt, jsonwebtoken |
+| 7 | [[Auth & Middleware dengan JWT|Minggu 7]] | bcryptjs, jsonwebtoken, cookie-parser |
 | — | **UTS** | |
 | 8 | Business model — API key & rate limit | middleware API key, metering |
 | 9 | Database migration | sequelize-cli, seeders |
@@ -33,7 +33,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 14 | GraphQL dengan Apollo | @apollo/server |
 | — | **UAS** | |
 
-Minggu 7 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
+Minggu 8 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
 
 ## Untuk mahasiswa — repo ini hanya-baca untuk kalian
 
