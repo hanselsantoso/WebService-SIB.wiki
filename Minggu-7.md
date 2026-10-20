@@ -52,6 +52,45 @@ kredensial demo ini di deployment.
 - Login username tak dikenal tetap menjalankan `bcrypt.compare()` memakai
   dummy hash untuk mengurangi kebocoran lewat perbedaan waktu respons.
 
+### Contoh isi access token
+
+Berikut contoh **decoded payload** fiktif, bukan token aktif:
+
+```json
+{
+  "pengguna": {
+    "id": 1,
+    "pengguna_nama": "admin",
+    "roles": "admin"
+  },
+  "iat": 1792450000,
+  "exp": 1792450030
+}
+```
+
+`pengguna.id`, `pengguna_nama`, dan `roles` berasal dari akun. `iat`
+(`issued at`) dan `exp` (`expiration`) adalah Unix seconds yang dibuat
+jsonwebtoken. Access token di project kedaluwarsa 30 detik setelah
+diterbitkan.
+
+Header JWT berisi `{"alg":"HS256","typ":"JWT"}`. Bentuk compact:
+
+```text
+base64url(header).base64url(payload).base64url(signature)
+```
+
+Ketiga bagian dapat dibaca/di-decode; signature bukan enkripsi. Signature
+HS256 memakai `ACCESS_TOKEN_SECRET` untuk membuktikan token tidak diubah
+dan diterbitkan oleh pihak yang memegang secret. Jangan letakkan password,
+hash, API key, atau data pribadi di payload. Kirim token lewat HTTPS:
+
+```http
+Authorization: Bearer <accessToken>
+```
+
+Refresh token membawa identitas serupa tetapi memakai secret berbeda,
+expiry satu hari, dan disimpan dalam cookie `httpOnly`.
+
 Logout membersihkan cookie client, tetapi token yang sudah dicuri masih
 berlaku sampai expiry. Pencabutan token sungguhan memerlukan penyimpanan
 refresh token atau denylist server-side.
