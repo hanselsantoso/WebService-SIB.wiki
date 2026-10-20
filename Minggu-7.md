@@ -93,6 +93,21 @@ Authorization: Bearer <JWT>
 autentikasi, bukan bagian token. Token adalah semua string setelah `Bearer`;
 signature merupakan segmen ketiga di dalam token, bukan HTTP header terpisah.
 
+| Lokasi | Isi |
+|---|---|
+| Response `POST /auth/login` → JSON `accessToken` | JWT utuh: `SEG1.SEG2.SEG3` |
+| Request protected route → HTTP `Authorization` | `Bearer ` + JWT utuh |
+| JWT segmen 1 (`token.split('.')[0]`) | JWT header, Base64URL dari `{"alg":"HS256","typ":"JWT"}` |
+| JWT segmen 2 (`token.split('.')[1]`) | Payload, Base64URL dari JSON pengguna + `iat`/`exp` |
+| JWT segmen 3 (`token.split('.')[2]`) | Signature HMAC-SHA256; diverifikasi dengan `ACCESS_TOKEN_SECRET` |
+
+Di Postman, buka response Login untuk melihat `accessToken`, lalu lihat tab
+Headers pada request Profil: nilainya harus berbentuk `Bearer eyJ...`.
+`eyJ...` adalah awal JWT segmen pertama; titik pertama memulai payload,
+titik kedua memulai signature. Decode segmen header dan payload untuk
+membaca JSON-nya; signature dipakai untuk verifikasi, bukan untuk
+menyembunyikan isi token.
+
 Ketiga bagian dapat dibaca/di-decode; signature bukan enkripsi. Signature
 HS256 memakai `ACCESS_TOKEN_SECRET` untuk membuktikan token tidak diubah
 dan diterbitkan oleh pihak yang memegang secret. Jangan letakkan password,
