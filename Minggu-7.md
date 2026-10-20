@@ -79,6 +79,20 @@ Header JWT berisi `{"alg":"HS256","typ":"JWT"}`. Bentuk compact:
 base64url(header).base64url(payload).base64url(signature)
 ```
 
+Letaknya saat dikirim lewat HTTP:
+
+```text
+Authorization: Bearer <JWT>
+                └─────┘└────────────────────────────────────────────┘
+                 scheme  token UTUH: SEG1.SEG2.SEG3
+                         ├───┘ ├───┘ ├───┘
+                         header payload signature
+```
+
+`Authorization` adalah nama **HTTP header**. `Bearer` adalah skema
+autentikasi, bukan bagian token. Token adalah semua string setelah `Bearer`;
+signature merupakan segmen ketiga di dalam token, bukan HTTP header terpisah.
+
 Ketiga bagian dapat dibaca/di-decode; signature bukan enkripsi. Signature
 HS256 memakai `ACCESS_TOKEN_SECRET` untuk membuktikan token tidak diubah
 dan diterbitkan oleh pihak yang memegang secret. Jangan letakkan password,
