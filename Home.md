@@ -45,20 +45,22 @@ git clone https://github.com/hanselsantoso/WebService-SIB.git
 git pull   # update materi minggu-minggu berikutnya
 ```
 
-Pekerjaan praktikum kalian disimpan di **repository sendiri**
-(`soa-prak<N>-<NRP>` — lihat `TUGAS.md` tiap minggu): buat repo kosong di
-GitHub atas nama kalian, salin folder minggu yang dikerjakan ke dalamnya,
-lalu push ke sana. `node_modules/` dan `.env` tidak pernah masuk git.
+Jika perlu menyimpan salinan project kalian, gunakan **repository sendiri**
+di GitHub; jangan push ke repository materi ini. `node_modules/` dan `.env`
+tidak pernah masuk git. Mulai Minggu 7 tidak ada tugas mingguan terpisah;
+materi hanya melanjutkan project semester yang sama.
 
 ## Cara pakai repository
 
-Setiap minggu punya folder (`w1`, `w2`, ...) dengan isi yang selalu sama:
+Setiap minggu punya folder (`w1`, `w2`, ...) dengan materi dan source code.
+Mulai Minggu 7 tidak ada tugas terpisah: materi berikutnya menambah fitur
+ke project semester yang sama.
 
 | File | Isi |
 |---|---|
 | `README.md` | Cara menjalankan + daftar endpoint |
 | `PANDUAN.md` | Cara install + penjelasan materi minggu tersebut |
-| `TUGAS.md` | Latihan dan tugas yang dikumpulkan (bila ada) |
+| `TUGAS.md` | Berkas historis Minggu 2–6; tidak dibuat untuk Minggu 7 ke depan |
 | `postman/` | Koleksi Postman untuk mengetes semua endpoint |
 
 ## Instalasi umum (sekali di awal semester)

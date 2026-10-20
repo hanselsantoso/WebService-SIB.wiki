@@ -67,7 +67,11 @@ refresh token atau denylist server-side.
 | GET | `/api/v1/auth/rahasia` | contoh admin-only |
 | GET | `/api/v1/pengguna/profil` | contoh route JWT-protected |
 
-Materi lengkap dan tugas: folder [`w7`](https://github.com/hanselsantoso/WebService-SIB/tree/main/w7).
+Materi lengkap: folder [`w7`](https://github.com/hanselsantoso/WebService-SIB/tree/main/w7).
+
+Tidak ada tugas terpisah mulai Minggu 7. Materi ini melanjutkan project
+semester yang sudah dibuat; minggu berikutnya menambahkan fitur pada
+project yang sama.
 
 Koleksi Postman W7 menjalankan alur register/login/refresh/logout dan
 menguji 401, token tidak valid, role admin/visitor. Seed admin hanya untuk
