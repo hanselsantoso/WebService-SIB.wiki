@@ -24,7 +24,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 6 | [[3rd Party API dengan Axios\|Minggu 6]] | axios |
 | 7 | [[Auth & Middleware dengan JWT|Minggu 7]] | bcryptjs, jsonwebtoken, cookie-parser |
 | — | **UTS** | |
-| 8 | Business model — API key & rate limit | middleware API key, metering |
+| 8 | [[API Key, Metering & Rate Limit|Minggu 8]] | API key, metering, tier quota |
 | 9 | Database migration | sequelize-cli, seeders |
 | 10 | Dokumentasi Postman & automated testing | examples, newman |
 | 11 | File upload dengan multer | multer |
@@ -33,7 +33,7 @@ sejak Minggu 2 — hanya implementasinya yang berlapis.
 | 14 | GraphQL dengan Apollo | @apollo/server |
 | — | **UAS** | |
 
-Minggu 8 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
+Minggu 9 ke atas: materi menyusul di wiki ini saat folder minggunya dirilis.
 
 ## Untuk mahasiswa — repo ini hanya-baca untuk kalian
 
