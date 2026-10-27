@@ -12,7 +12,7 @@ Di folder `w8`:
 npm install
 cp .env.example .env        # MySQL + secret JWT dari Minggu 7
 npm run db:migrate
-npm run dev                 # http://localhost:3001
+npm run dev                 # http://localhost:3002
 ```
 
 > `db:migrate` menjalankan seed yang me-reset data demo lokal. Jangan
